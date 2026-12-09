@@ -1,0 +1,9 @@
+{
+  "title": "Jeu de mémoire",
+  "language": "Langue",
+  "description": "Un jeu classique d'entraînement de la mémoire où les joueurs doivent découvrir des paires d'images correspondantes parmi des cartes retournées.",
+  "moves": "Coups : ",
+  "matches": "Paires : ",
+  "new_game": "Nouvelle partie",
+  "congratulations": "Félicitations ! Vous avez gagné en {moves, plural, one {# coup} other {# coups}} !"
+}

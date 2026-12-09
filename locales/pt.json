@@ -1,0 +1,9 @@
+{
+  "title": "Jogo da memória",
+  "language": "Idioma",
+  "description": "Um jogo clássico de treinamento da memória onde os jogadores precisam descobrir pares de imagens correspondentes entre cartas viradas.",
+  "moves": "Movimentos: ",
+  "matches": "Pares: ",
+  "new_game": "Novo jogo",
+  "congratulations": "Parabéns! Você venceu em {moves, plural, one {# movimento} other {# movimentos}}!"
+}

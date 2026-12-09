@@ -1,0 +1,9 @@
+{
+  "title": "Memory-spel",
+  "language": "Språk",
+  "description": "Ett klassiskt minnesträningsspel där spelarna måste hitta matchande bildpar bland vända kort.",
+  "moves": "Drag: ",
+  "matches": "Matchningar: ",
+  "new_game": "Nytt spel",
+  "congratulations": "Grattis! Du vann på {moves, plural, one {# drag} other {# drag}}!"
+}

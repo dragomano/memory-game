@@ -1,0 +1,9 @@
+{
+  "title": "Memory-spill",
+  "language": "Språk",
+  "description": "Et klassisk hukommelsestreningsspill der spillerne må finne matchende bildeblant vendte kort.",
+  "moves": "Trekk: ",
+  "matches": "Par: ",
+  "new_game": "Nytt spill",
+  "congratulations": "Gratulerer! Du vant på {moves, plural, one {# trekk} other {# trekk}}!"
+}

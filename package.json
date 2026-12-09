@@ -1,0 +1,45 @@
+{
+  "name": "@dragomano/memory-game",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dragomano/memory-game.git"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./locales/*.json": "./locales/*.json",
+    "./locales/*": "./locales/*.json"
+  },
+  "files": [
+    "dist",
+    "locales",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "preview": "pnpm exec vite preview --outDir site --host 127.0.0.1 --port 4174 --strictPort",
+    "build": "vite build && tsc --declaration --emitDeclarationOnly --outDir dist --rootDir src",
+    "build:demo": "pnpm run build && node examples/build.mjs",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "prepack": "pnpm run build"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "intl-messageformat": "^10.7.18",
+    "sass": "^1.109.0",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2"
+  }
+}

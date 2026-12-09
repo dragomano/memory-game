@@ -1,0 +1,9 @@
+{
+  "title": "Paměťová hra",
+  "language": "Jazyk",
+  "description": "Klasická hra na trénink paměti, kde hráči musí najít shodné dvojice obrázků mezi otočenými kartami.",
+  "moves": "Tahy: ",
+  "matches": "Shody: ",
+  "new_game": "Nová hra",
+  "congratulations": "Gratulujeme! Vyhrál jsi v {moves, plural, one {# tahu} few {# tazích} other {# tazích}}!"
+}

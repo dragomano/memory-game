@@ -1,0 +1,9 @@
+{
+  "title": "Memory igra",
+  "language": "Jezik",
+  "description": "Klasična igra za trening spomina, kjer igralci iščejo ujemajoče se pare slik med obrnjenimi karticami.",
+  "moves": "Poteze: ",
+  "matches": "Pari: ",
+  "new_game": "Nova igra",
+  "congratulations": "Čestitke! Zmagal si v {moves, plural, one {# potezi} other {# potezah}}!"
+}

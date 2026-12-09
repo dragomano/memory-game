@@ -1,0 +1,9 @@
+{
+  "title": "Memory-spil",
+  "language": "Sprog",
+  "description": "Et klassisk hukommelsestræningsspil, hvor spillerne skal finde matchende billedpar blandt vendte kort.",
+  "moves": "Træk: ",
+  "matches": "Par: ",
+  "new_game": "Nyt spil",
+  "congratulations": "Tillykke! Du vandt på {moves, plural, one {# træk} other {# træk}}!"
+}

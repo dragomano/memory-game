@@ -1,0 +1,9 @@
+{
+  "title": "Memory-spel",
+  "language": "Taal",
+  "description": "Een klassiek geheugentrainingsspel waarbij spelers overeenkomende afbeeldingenparen moeten ontdekken tussen omgedraaide kaarten.",
+  "moves": "Zetten: ",
+  "matches": "Paren: ",
+  "new_game": "Nieuw spel",
+  "congratulations": "Gefeliciteerd! Je hebt gewonnen in {moves, plural, one {# zet} other {# zetten}}!"
+}

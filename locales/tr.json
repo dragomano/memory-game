@@ -1,0 +1,9 @@
+{
+  "title": "Hafıza oyunu",
+  "language": "Dil",
+  "description": "Kullanıcıların ters çevrilmiş kartlardan görselleri eşleşen çiftleri keşfetmesini gerektiren klasik bir hafıza eğitme oyunu.",
+  "moves": "Hareketeler: ",
+  "matches": "Eşleşmeler: ",
+  "new_game": "Yeni oyun",
+  "congratulations": "Tebrikler! {moves, plural, one {# hareket} other {# hareket}}le kazandınız!"
+}

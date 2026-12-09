@@ -1,0 +1,9 @@
+{
+  "title": "Gra pamięciowa",
+  "language": "Język",
+  "description": "Klasyczna gra ćwicząca pamięć, w której gracze muszą odnajdować pasujące pary obrazków wśród odwróconych kart.",
+  "moves": "Ruchy: ",
+  "matches": "Pary: ",
+  "new_game": "Nowa gra",
+  "congratulations": "Gratulacje! Wygrałeś w {moves, plural, one {# ruchu} few {# ruchach} other {# ruchach}}!"
+}

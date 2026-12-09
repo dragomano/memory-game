@@ -1,0 +1,9 @@
+{
+  "title": "Memory-Spiel",
+  "language": "Sprache",
+  "description": "Ein klassisches Gedächtnistrainingsspiel, bei dem die Spieler passende Bildpaare unter umgedrehten Karten finden müssen.",
+  "moves": "Züge: ",
+  "matches": "Paare: ",
+  "new_game": "Neues Spiel",
+  "congratulations": "Glückwunsch! Du hast in {moves, plural, one {# Zug} other {# Zügen}} gewonnen!"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Gioco di memoria",
+  "language": "Lingua",
+  "description": "Un classico gioco di allenamento della memoria in cui i giocatori devono scoprire coppie di immagini corrispondenti tra le carte capovolte.",
+  "moves": "Mosse: ",
+  "matches": "Abbinamenti: ",
+  "new_game": "Nuovo gioco",
+  "congratulations": "Congratulazioni! Hai vinto con {moves, plural, one {# mossa} other {# mosse}}!"
+}
